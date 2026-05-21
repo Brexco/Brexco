@@ -21,6 +21,9 @@ Currently, I'm improving my skills in **Python, IoT systems, web development and
 
 ## Projects
 
+### Thermistor-Temperature-Monitor
+ESP8266 thermistor monitor with web dashboard, alarm LEDs, servo trigger and fan monitoring.
+
 ### IoT Weather Station
 A sensor-based weather station with an OLED display and local web server.
 
