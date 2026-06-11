@@ -12,7 +12,7 @@ Currently, I'm improving my skills in **Python, IoT systems, web development and
 
 ## 🛠️ Technologies
 
-**Code:** Python, C++ basics, HTML, CSS, JavaScript  
+**Code:** Python, C++ basics, HTML, CSS  
 **Embedded:** ESP8266, ESP32, sensors, IoT  
 **CAD:** SolidWorks, CATIA V5, Inventor  
 **Tools:** Git, GitHub, LTspice, EAGLE, 3D printing
